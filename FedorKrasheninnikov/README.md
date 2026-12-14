@@ -1,9 +1,10 @@
 # FedorKrasheninnikov - Video Transcripts
 
-This folder contains 74 video transcripts.
+This folder contains 75 video transcripts.
 
 ## Videos
 
+- **2026-10-20** - [Trump and Zelensky: Tensions Escalate | Fyodor Krasheninnikov on Politeka channel](./vJyi2ct-3NU-Trump-and-Zelensky-Tensions-Escalate-Fyodor-Krashe.md)
 - **2026-06-14** - [Antoinism: The Only Religion Born in Belgium I Fyodor Krasheninnikov, Voice of Brussels podcast](./bAcyWV8DkOo-Antoinism-The-Only-Religion-Born-in-Belgium-I-Fyod.md)
 - **2026-06-07** - [How and Why Brussels Became the Capital of Europe I Fyodor Krasheninnikov, ](./LtXyHiqF4pQ-How-and-Why-Brussels-Became-the-Capital-of-Europe-.md)
 - **2026-06-03** - [St. Petersburg Forum in Smoke. Armenia at a Crossroads | Fyodor Krasheninnikov on the ](./mN7zcn7C99Y-St-Petersburg-Forum-in-Smoke-Armenia-at-a-Crossroa.md)
